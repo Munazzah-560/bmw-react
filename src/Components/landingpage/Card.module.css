@@ -1,0 +1,45 @@
+.para{
+    font-size: 30px;
+    color: black;
+    padding: 60px;
+   
+}
+.grid{
+    margin: 50px;
+}
+.news{
+    color: black;
+    font-weight: bold;
+    position: relative;
+    bottom: 50px;
+    
+}
+.card{
+  margin: 30px;
+}
+.video{
+    position: relative;
+    left: 60px;
+}
+.become{
+    color: black;
+    text-align: center;
+    font-size: 25px;
+    padding: 50px;
+
+
+}
+.explain{
+    color: black;
+    font-weight: bold;
+    position: relative;
+    bottom: 30px;
+    right: 40px;
+
+}
+.expert{
+    position: relative;
+    left: 100px;
+    top:50px;
+    
+}

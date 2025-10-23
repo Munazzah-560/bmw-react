@@ -1,0 +1,34 @@
+.footer>li{
+     padding: 10px;
+     display: inline-block;
+     margin: 20px;
+     position: relative;
+     left: 100px;
+     top: 30px;
+}
+.footer>li>a{
+    text-decoration: none;
+    color: grey;
+    font-size: 20px;
+
+}
+.quick>li{
+    list-style-type: none;}
+
+
+.quick>li>a{
+    text-decoration: none;
+    color: grey;
+}
+li>a:hover{
+    color: #fff;
+}
+.end{
+    margin-top: 20px;
+    color: #fff;
+}
+h4{
+    margin: 30px;
+    color: #fff;
+    padding: 20px;
+}
